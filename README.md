@@ -15,9 +15,11 @@ Every photo on the site is a placeholder right now (navy blueprint-style boxes w
 | `strengths.jpg` | Homepage "Strengths" card |
 | `goals.jpg` | Homepage "Goals" card |
 | `spindrift-1.jpg` – `spindrift-4.jpg` | Spindrift Tiny Homes project (4 photos) |
+| `bamboo-bridge-1.jpg` – `bamboo-bridge-6.jpg` | Bamboo Bridge Design project (6 real photos already in place) |
 | `architecture-1.jpg` – `architecture-6.jpg` | Architecture & Design project (6 photos) |
 | `eng105-1.jpg` – `eng105-6.jpg` | Engineering 105 Drafting project (6 photos) |
 | `rocketry-1.jpg`, `rocketry-2.jpg` | Rocketry Club project (add photos if you have any) |
+| `cubesat-1.jpg`, `cubesat-2.jpg` | CubeSat Assembly project — placeholders for now, swap in real photos/renders as the project develops |
 | `autocad-home-1.jpg`, `autocad-home-2.jpg` | AutoCAD Home Design project (add photos if you have any) |
 
 Tips:

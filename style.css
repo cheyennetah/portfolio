@@ -79,6 +79,27 @@ section { padding: 96px 0; }
   margin-bottom: 18px;
 }
 
+.status-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(217, 138, 61, 0.1);
+  border: 1px solid rgba(217, 138, 61, 0.3);
+  padding: 8px 16px;
+  border-radius: 999px;
+  margin: 6px 0 22px;
+}
+.status-note .dot-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
 /* ---------- Scroll progress bar ---------- */
 .scroll-progress {
   position: fixed;
@@ -378,6 +399,38 @@ section { padding: 96px 0; }
   color: var(--navy);
 }
 
+/* ---------- Skills (standalone section) ---------- */
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
+/* ---------- Experience ---------- */
+.exp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.exp-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 28px;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
+}
+.exp-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: transparent; }
+.exp-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+.exp-card-head h4 { margin: 0; color: var(--navy-deep); font-family: "Space Grotesk", sans-serif; font-size: 1.05rem; }
+.exp-dates { font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+.exp-org { font-size: 0.88rem; color: var(--navy); font-weight: 600; margin-bottom: 12px; }
+.exp-card ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: 0.94rem; }
+.exp-card li { margin-bottom: 5px; }
+.exp-card .role-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--navy);
+  background: rgba(31,56,100,0.08);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin: 10px 8px 0 0;
+}
+
 /* ---------- Achievements / Strengths / Goals ---------- */
 .triad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .triad-card {
@@ -608,6 +661,8 @@ footer {
   .hero-inner { grid-template-columns: 1fr; }
   .hero-portrait-wrap { max-width: 320px; margin: 0 auto; }
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .exp-grid { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: 1fr; }
   .triad { grid-template-columns: 1fr; }
   .project-grid { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: 1fr; }
