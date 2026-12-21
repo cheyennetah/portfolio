@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circuit Analysis &amp; Lab | Cheyenne Taherkhan</title>
+<meta name="claude:search" content="An engineering student's portfolio website with project case studies. Visitors browse photo-led pages on a tiny home build, a bamboo truss bridge, a rocket club, circuits labs and technical drafting. Navy and white design with orange accents, like a personal resume site.">
+<meta name="description" content="My workflow for every circuit: solve it by hand first, then prove it in a simulator and in MATLAB. I finished Electronic Circuits and its lab with an A+ in both.">
+<meta property="og:title" content="Circuit Analysis &amp; Lab | Cheyenne Taherkhan">
+<meta property="og:description" content="My workflow for every circuit: solve it by hand first, then prove it in a simulator and in MATLAB. I finished Electronic Circuits and its lab with an A+ in both.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Cheyenne Taherkhan<span>.</span></a>
+  <ul>
+    <li><a class="l" href="index.html#work">Work</a></li>
+    <li><a class="l" href="index.html#about">About</a></li>
+    <li><a class="l" href="index.html#experience">Experience</a></li>
+    <li><a class="l" href="Cheyenne_Taherkhan_Resume.pdf" target="_blank">Resume</a></li>
+  </ul>
+  <a class="btn primary" href="mailto:taherkhancheyenne@gmail.com">Contact</a>
+</div></nav>
+
+<header class="case-hero"><div class="wrap">
+  <a class="back" href="index.html#work">&larr; All projects</a>
+  <div class="eyebrow" style="margin-top:18px">ENGR 117 / 117L · Fall 2026</div>
+  <h1>Circuit Analysis &amp; Lab</h1>
+  <p class="lead">My workflow for every circuit: solve it by hand first, then prove it in a simulator and in MATLAB. I finished Electronic Circuits and its lab with an A+ in both.</p>
+  <div class="meta"><div><span>Classes</span><b>ENGR 117 + 117L</b></div><div><span>Grade</span><b>A+ and A+</b></div><div><span>Tools</span><b>MATLAB, LTspice, Falstad</b></div><div><span>Bench</span><b>Scope, DMM, breadboard</b></div></div>
+</div></header>
+<div class="cover"><div class="wrap"><img src="img/circ-matlab.jpg" alt="Circuit Analysis &amp; Lab"></div></div>
+<main class="case"><section><div class="wrap"><div class="prose">
+
+<h2>Hand first, then check</h2>
+<p>For the computer assignments I solved each circuit on paper with nodal and mesh analysis, then built the same circuit in Falstad and LTspice to confirm the voltages and currents matched. For transient problems I plotted the analytical answer in MATLAB against the simulated one.</p>
+<div class='gallery'><figure class="contain"><img src="img/circ-hand.jpg" alt="Hand solution for an RC transient: time constant and v(t)" loading="lazy"><figcaption>Hand solution for an RC transient: time constant and v(t)</figcaption></figure><figure class="contain"><img src="img/circ-matlab.jpg" alt="MATLAB plot of the RC natural response" loading="lazy"><figcaption>MATLAB plot of the RC natural response</figcaption></figure></div>
+<div class='gallery'><figure class="contain"><img src="img/circ-falstad.jpg" alt="DC network checked in Falstad, matching my hand-calculated branch currents" loading="lazy"><figcaption>DC network checked in Falstad, matching my hand-calculated branch currents</figcaption></figure><figure class="contain"><img src="img/circ-rc.jpg" alt="Switched RC circuit built in the simulator" loading="lazy"><figcaption>Switched RC circuit built in the simulator</figcaption></figure></div>
+<h2>On the bench</h2>
+<p>In the lab I built circuits on a breadboard and measured them with a multimeter and an oscilloscope, including RC time-constant and bridge-circuit labs. In Physics 122 I used the oscilloscope to measure signals and build Lissajous figures by comparing two waveforms.</p>
+<div class='gallery'><figure class="contain"><img src="img/circ-scope.jpg" alt="Lissajous figures from the oscilloscope lab (PHYS 122)" loading="lazy"><figcaption>Lissajous figures from the oscilloscope lab (PHYS 122)</figcaption></figure><figure class="contain"><img src="img/circ-wave.jpg" alt="Waveforms from the RC charging analysis" loading="lazy"><figcaption>Waveforms from the RC charging analysis</figcaption></figure></div>
+<div class="callout"><b>Why this matters for aerospace</b>Every vehicle I want to work on has sensors, power and avionics. Being able to read a circuit, predict it and measure it is part of being a useful test or integration engineer.</div>
+
+</div><div class="next"><a href="rocketry.html">&larr; Rocket Propulsion Subteam</a><a href="drafting.html">Technical Drafting &rarr;</a></div></div></section></main>
+<footer><div class="wrap">Cheyenne Taherkhan · Aerospace Engineering · Santa Barbara City College · <a href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326" target="_blank">LinkedIn</a></div></footer>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('figure img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>

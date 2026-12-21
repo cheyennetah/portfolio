@@ -1,138 +1,62 @@
-<title>Bamboo Bridge Design — Cheyenne Taherkhan</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ENGR 115 Statics bamboo truss bridge project — Pratt truss design, method of joints analysis, and physical load testing. Cheyenne Taherkhan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bamboo Truss Bridge | Cheyenne Taherkhan</title>
+<meta name="claude:search" content="An engineering student's portfolio website with project case studies. Visitors browse photo-led pages on a tiny home build, a bamboo truss bridge, a rocket club, circuits labs and technical drafting. Navy and white design with orange accents, like a personal resume site.">
+<meta name="description" content="A four-panel Pratt truss built from bamboo skewers and epoxy, designed entirely from hand statics before we cut a single member. We predicted which member would fail first, and under load it did.">
+<meta property="og:title" content="Bamboo Truss Bridge | Cheyenne Taherkhan">
+<meta property="og:description" content="A four-panel Pratt truss built from bamboo skewers and epoxy, designed entirely from hand statics before we cut a single member. We predicted which member would fail first, and under load it did.">
+<meta property="og:image" content="img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Cheyenne Taherkhan<span>.</span></a>
+  <ul>
+    <li><a class="l" href="index.html#work">Work</a></li>
+    <li><a class="l" href="index.html#about">About</a></li>
+    <li><a class="l" href="index.html#experience">Experience</a></li>
+    <li><a class="l" href="Cheyenne_Taherkhan_Resume.pdf" target="_blank">Resume</a></li>
+  </ul>
+  <a class="btn primary" href="mailto:taherkhancheyenne@gmail.com">Contact</a>
+</div></nav>
 
-<div class="scroll-progress"></div>
+<header class="case-hero"><div class="wrap">
+  <a class="back" href="index.html#work">&larr; All projects</a>
+  <div class="eyebrow" style="margin-top:18px">ENGR 115 Statics · Team of 4</div>
+  <h1>Bamboo Truss Bridge</h1>
+  <p class="lead">A four-panel Pratt truss built from bamboo skewers and epoxy, designed entirely from hand statics before we cut a single member. We predicted which member would fail first, and under load it did.</p>
+  <div class="meta"><div><span>Team</span><b>Group Zeta, 4 people</b></div><div><span>My role</span><b>Design, build, analysis</b></div><div><span>Timeline</span><b>Oct 20 to Nov 26</b></div><div><span>Result</span><b>Predicted failure confirmed</b></div></div>
+</div></header>
+<div class="cover"><div class="wrap"><img src="img/bridge-1.jpg" alt="Bamboo Truss Bridge"></div></div>
+<main class="case"><section><div class="wrap"><div class="prose">
 
-<nav class="site-nav">
-  <div class="nav-inner">
-    <a href="index.html" class="brand"><span class="dot"></span>Cheyenne Taherkhan</a>
-    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html" data-page="index.html">Home</a></li>
-      <li><a href="work.html" data-page="work.html">Work</a></li>
-      <li><a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a></li>
-    </ul>
-  </div>
-</nav>
+<h2>The brief</h2>
+<p>Design, build and test a bridge made only of bamboo skewers and epoxy. It had to span a 24-inch gap and carry a two-point load at a fixed ratio, and the whole design had to be justified with statics before construction. Grading weighted the written analysis heavily, so the numbers mattered as much as the build.</p>
+<h2>Why a Pratt truss</h2>
+<p>A Pratt truss puts the diagonals in tension, which plays to the tensile strength of bamboo, and it's clean to solve with the method of joints. The hard part wasn't picking the truss. It was choosing member lengths and angles that kept the equilibrium math clean without making the geometry hard to build.</p>
+<div class="stats"><div class="stat"><b>7 in</b><span>panel width</span></div><div class="stat"><b>5.25 in</b><span>truss height</span></div><div class="stat"><b>36.87° / 53.13°</b><span>panel angles from a 3-4-5 layout</span></div></div>
+<div class='gallery'><figure class="contain"><img src="img/bridge-3.jpg" alt="Free-body diagram with reactions and member geometry" loading="lazy"><figcaption>Free-body diagram with reactions and member geometry</figcaption></figure><figure class="contain"><img src="img/bridge-4.jpg" alt="Member force table across a range of load ratios" loading="lazy"><figcaption>Member force table across a range of load ratios</figcaption></figure></div>
+<h2>Analysis</h2>
+<p>We worked every joint by hand with free-body diagrams, then cross-checked the full member-force table in a shared spreadsheet across a range of load ratios. The analysis pointed to one member as the first to fail at the 1/4 and 3/4 span load positions. We marked it on the bridge before testing.</p>
+<div class='gallery three'><figure><img src="img/bridge-2.jpg" alt="Working the joint equations as a team" loading="lazy"><figcaption>Working the joint equations as a team</figcaption></figure><figure><img src="img/bridge-5.jpg" alt="Epoxying joints" loading="lazy"><figcaption>Epoxying joints</figcaption></figure><figure><img src="img/bridge-6.jpg" alt="Tape-stage prototype to check geometry" loading="lazy"><figcaption>Tape-stage prototype to check geometry</figcaption></figure></div>
+<div class="callout"><b>Result</b>Under physical load testing, the member we flagged was the one that failed. The hand analysis matched the real structure.</div>
+<h2>What I took from it</h2>
+<ul><li>Building a taped prototype first caught geometry and symmetry problems before the epoxy made them permanent.</li>
+<li>Choosing dimensions that make the math clean is a real design decision, not a shortcut.</li></ul>
 
-<header class="project-hero">
-  <div class="container">
-    <a href="work.html" class="back-link reveal">← All projects</a>
-    <span class="eyebrow reveal">ENGR 115 Statics · Group Zeta</span>
-    <h1 class="reveal">Bamboo Bridge Design</h1>
-    <p class="reveal" style="max-width:64ch;font-size:1.05rem;">A four-panel Pratt truss bridge built from bamboo skewers and epoxy with three teammates, designed entirely from hand-calculated statics before a single member was cut. We predicted exactly which member would fail under load — and under physical testing, it did.</p>
-    <div class="project-meta reveal">
-      <div><span>Team</span><strong>Group Zeta — 4 members</strong></div>
-      <div><span>My role</span><strong>Design, construction &amp; analysis</strong></div>
-      <div><span>Timeline</span><strong>Oct 20 – Nov 23, tested Nov 26</strong></div>
-      <div><span>Result</span><strong>Predicted failure member confirmed</strong></div>
-    </div>
-  </div>
-</header>
-
-<section style="padding-top:10px;">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">The Brief</span>
-      <h2>Design it on paper first. Build it once.</h2>
-    </div>
-    <p class="reveal" style="max-width:70ch;">Our assignment was to design, build, and test a bridge made only of bamboo skewers and epoxy, spanning a 24-inch gap and supporting a two-point load at a fixed ratio — with the whole design justified by statics before construction started. Grading weighted the written analysis heavily, so getting the numbers right mattered as much as the build itself.</p>
-    <p class="reveal" style="max-width:70ch;">We chose a <strong>Pratt truss</strong>, mostly for its simplicity: it puts the diagonal members in tension, which plays to the tensile strength of bamboo skewers, and it's straightforward to solve with the method of joints. The harder part of brainstorming wasn't the truss type — it was landing on member lengths and angles that kept the equilibrium math clean without making the geometry impractical to build.</p>
-  </div>
-</section>
-
-<section style="padding-top:0;">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">The Design</span>
-      <h2>Four-panel Pratt truss, solved by hand</h2>
-    </div>
-    <div class="project-meta reveal" style="margin-bottom:32px;">
-      <div><span>Panel width</span><strong>7 in</strong></div>
-      <div><span>Truss height</span><strong>5.25 in</strong></div>
-      <div><span>Diagonal length</span><strong>8.75 in</strong></div>
-      <div><span>Total span</span><strong>≈ 28 in</strong></div>
-      <div><span>Supports</span><strong>Pin (A) · Roller (E)</strong></div>
-      <div><span>Predicted failure</span><strong>Center diagonal / bottom mid-chord</strong></div>
-    </div>
-    <p class="reveal" style="max-width:70ch;">We worked every joint by hand with free-body diagrams and the method of joints, then cross-checked the full member-force table in a shared spreadsheet across a range of load ratios. That analysis pointed to one specific member as the predicted first-failure point, at the 1/4 and 3/4 span load positions — which we flagged on the physical bridge before testing ever began.</p>
-  </div>
-</section>
-
-<section class="gallery reveal-stagger">
-  <div class="gallery-item">
-    <div class="img-wrap"><img src="bamboo-bridge-1.jpg" alt="Tape-stage Pratt truss bridge prototype"></div>
-    <div class="cap"><strong>Tape-stage prototype</strong>Our first full assembly, held together with tape so we could verify joint geometry and symmetry before committing to epoxy.</div>
-  </div>
-  <div class="gallery-item">
-    <div class="img-wrap"><img src="bamboo-bridge-2.jpg" alt="Team working through statics calculations"></div>
-    <div class="cap"><strong>Statics session</strong>Working through joint equations and free-body diagrams together — this is where most of the actual engineering happened, well before any epoxy went on.</div>
-  </div>
-  <div class="gallery-item">
-    <div class="img-wrap"><img src="bamboo-bridge-3.jpg" alt="Hand-drawn truss free body diagram"></div>
-    <div class="cap"><strong>Free-body diagram</strong>Our truss geometry and reaction forces, worked out by hand — panel angles of 36.87° and 53.13° fell out of the 7 / 5.25 / 8.75-inch member lengths we chose.</div>
-  </div>
-  <div class="gallery-item">
-    <div class="img-wrap"><img src="bamboo-bridge-4.jpg" alt="Member force analysis spreadsheet"></div>
-    <div class="cap"><strong>Member force analysis</strong>Our spreadsheet tracking force in every member across a range of load ratios — the member that first exceeded its safe capacity became our predicted failure point.</div>
-  </div>
-  <div class="gallery-item">
-    <div class="img-wrap"><img src="bamboo-bridge-5.jpg" alt="Epoxy stage joint construction"></div>
-    <div class="cap"><strong>Epoxy stage</strong>Bonding joints for the final structure. This stage is unforgiving — once epoxy sets, geometry can't be adjusted, so accuracy in the tape stage really mattered.</div>
-  </div>
-  <div class="gallery-item">
-    <div class="img-wrap"><img src="bamboo-bridge-6.jpg" alt="Completed epoxy-stage bridge"></div>
-    <div class="cap"><strong>Completed bridge</strong>Final structure, ready for load testing — built exactly to the geometry we'd solved for.</div>
-  </div>
-</section>
-
-<section style="padding-top:0;">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">The Test</span>
-      <h2>It broke exactly where we said it would.</h2>
-    </div>
-    <p class="reveal" style="max-width:70ch;">We tested at a 2:1 load ratio, adding weight in stages. The bridge held up better than any of us expected — it took the first two load applications cleanly, with visible stress building right where our analysis predicted, before finally snapping at the member we'd flagged weeks earlier.</p>
-    <blockquote class="reveal" style="max-width:70ch;border-left:3px solid var(--navy);padding-left:20px;margin:28px 0;font-style:italic;color:var(--ink-soft);">
-      "By the time we got to the higher loads, we could see the stress forming exactly where our analysis suggested it would. When the bridge finally failed, it snapped at the predicted member, which confirmed that our calculations and analysis were accurate. Overall, the test went better than I expected, and it was satisfying to see our work line up almost perfectly with the real outcome." — from my section of our team report
-    </blockquote>
-    <p class="reveal" style="max-width:70ch;">That result was the actual point of the assignment: statics on paper predicting the behavior of something physical, and being right about it.</p>
-  </div>
-</section>
-
-<div class="container">
-  <div class="project-nav-links">
-    <a href="spindrift.html">← Spindrift Tiny Homes</a>
-    <a href="architecture.html">Architecture &amp; Design →</a>
-  </div>
-</div>
-
-<footer>
-  <div class="container footer-inner">
-    <span class="brand"><span class="dot"></span>Cheyenne Taherkhan</span>
-    <ul class="footer-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="work.html">Work</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326/" target="_blank" rel="noopener">LinkedIn</a></li>
-    </ul>
-    <span class="footer-note">© <span data-year></span> Cheyenne Taherkhan</span>
-  </div>
-</footer>
-
-<div class="lightbox">
-  <button class="lightbox-close" aria-label="Close">×</button>
-  <div class="lightbox-inner">
-    <img src="" alt="">
-    <div class="lightbox-cap"></div>
-  </div>
-</div>
-
-<script src="main.js"></script>
+</div><div class="next"><a href="spindrift.html">&larr; Spindrift Tiny Homes</a><a href="rocketry.html">Rocket Propulsion Subteam &rarr;</a></div></div></section></main>
+<footer><div class="wrap">Cheyenne Taherkhan · Aerospace Engineering · Santa Barbara City College · <a href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326" target="_blank">LinkedIn</a></div></footer>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('figure img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>

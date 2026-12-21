@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical Drafting | Cheyenne Taherkhan</title>
+<meta name="claude:search" content="An engineering student's portfolio website with project case studies. Visitors browse photo-led pages on a tiny home build, a bamboo truss bridge, a rocket club, circuits labs and technical drafting. Navy and white design with orange accents, like a personal resume site.">
+<meta name="description" content="A set of drawings covering the core of industrial drafting: section views, auxiliary projections, dimensioning and title blocks. This is where AutoCAD became my strongest tool.">
+<meta property="og:title" content="Technical Drafting | Cheyenne Taherkhan">
+<meta property="og:description" content="A set of drawings covering the core of industrial drafting: section views, auxiliary projections, dimensioning and title blocks. This is where AutoCAD became my strongest tool.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Cheyenne Taherkhan<span>.</span></a>
+  <ul>
+    <li><a class="l" href="index.html#work">Work</a></li>
+    <li><a class="l" href="index.html#about">About</a></li>
+    <li><a class="l" href="index.html#experience">Experience</a></li>
+    <li><a class="l" href="Cheyenne_Taherkhan_Resume.pdf" target="_blank">Resume</a></li>
+  </ul>
+  <a class="btn primary" href="mailto:taherkhancheyenne@gmail.com">Contact</a>
+</div></nav>
+
+<header class="case-hero"><div class="wrap">
+  <a class="back" href="index.html#work">&larr; All projects</a>
+  <div class="eyebrow" style="margin-top:18px">Coursework · 2024</div>
+  <h1>Technical Drafting</h1>
+  <p class="lead">A set of drawings covering the core of industrial drafting: section views, auxiliary projections, dimensioning and title blocks. This is where AutoCAD became my strongest tool.</p>
+  <div class="meta"><div><span>Focus</span><b>Drafting standards</b></div><div><span>Tools</span><b>AutoCAD, hand sketching</b></div><div><span>Views</span><b>Section, auxiliary, multiview</b></div><div><span>Output</span><b>Title-blocked sheets</b></div></div>
+</div></header>
+<div class="cover"><div class="wrap"><img src="img/draft-5.jpg" alt="Technical Drafting"></div></div>
+<main class="case"><section><div class="wrap"><div class="prose">
+
+<h2>What's here</h2>
+<p>Each drawing started as a hand sketch to get the views right, then went into AutoCAD with a proper template, title block and dimension style.</p>
+<div class='gallery'><figure class="contain"><img src="img/draft-5.jpg" alt="Multiview part drawing with dimensions and title block" loading="lazy"><figcaption>Multiview part drawing with dimensions and title block</figcaption></figure><figure class="contain"><img src="img/draft-6.jpg" alt="Gear-profile drawing with dimension style matched to spec" loading="lazy"><figcaption>Gear-profile drawing with dimension style matched to spec</figcaption></figure></div>
+<div class='gallery three'><figure class="contain"><img src="img/draft-1.jpg" alt="Isometric sketch with section A-A removed" loading="lazy"><figcaption>Isometric sketch with section A-A removed</figcaption></figure><figure class="contain"><img src="img/draft-2.jpg" alt="Front-adjacent auxiliary view" loading="lazy"><figcaption>Front-adjacent auxiliary view</figcaption></figure><figure class="contain"><img src="img/draft-3.jpg" alt="Isometric construction sketch" loading="lazy"><figcaption>Isometric construction sketch</figcaption></figure></div>
+<ul><li><b>Isometric section:</b> a full-scale isometric with section A-A removed to show the inside.</li>
+<li><b>Auxiliary view:</b> projected from the front view using a reference plane parallel to the inclined surface.</li>
+<li><b>Metric template:</b> set up a 279.4 x 215.9 mm sheet with a title block, scale factors and borders.</li>
+<li><b>Dimension style:</b> matched a specified style for single and multiview drawings, including circular features.</li></ul>
+
+</div><div class="next"><a href="circuits.html">&larr; Circuit Analysis &amp; Lab</a><a href="architecture.html">Architecture &amp; Design &rarr;</a></div></div></section></main>
+<footer><div class="wrap">Cheyenne Taherkhan · Aerospace Engineering · Santa Barbara City College · <a href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326" target="_blank">LinkedIn</a></div></footer>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('figure img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>

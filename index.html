@@ -1,250 +1,99 @@
-<title>Cheyenne Taherkhan — Aerospace Engineering Portfolio</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Cheyenne Taherkhan — Aerospace engineering student at Santa Barbara City College. CAD design, structural analysis, and hands-on fabrication work.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cheyenne Taherkhan | Aerospace Engineering Portfolio</title>
+<meta name="claude:search" content="An engineering student's portfolio website with project case studies. Visitors browse photo-led pages on a tiny home build, a bamboo truss bridge, a rocket club, circuits labs and technical drafting. Navy and white design with orange accents, like a personal resume site.">
+<meta name="description" content="Aerospace engineering student at Santa Barbara City College. AutoCAD design, structural testing, rocketry and circuits projects.">
+<meta property="og:title" content="Cheyenne Taherkhan | Aerospace Engineering Portfolio">
+<meta property="og:description" content="Aerospace engineering student at Santa Barbara City College. AutoCAD design, structural testing, rocketry and circuits projects.">
+<meta property="og:image" content="img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Cheyenne Taherkhan<span>.</span></a>
+  <ul>
+    <li><a class="l" href="index.html#work">Work</a></li>
+    <li><a class="l" href="index.html#about">About</a></li>
+    <li><a class="l" href="index.html#experience">Experience</a></li>
+    <li><a class="l" href="Cheyenne_Taherkhan_Resume.pdf" target="_blank">Resume</a></li>
+  </ul>
+  <a class="btn primary" href="mailto:taherkhancheyenne@gmail.com">Contact</a>
+</div></nav>
 
-<div class="scroll-progress"></div>
-
-<nav class="site-nav">
-  <div class="nav-inner">
-    <a href="index.html" class="brand"><span class="dot"></span>Cheyenne Taherkhan</a>
-    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html" data-page="index.html">Home</a></li>
-      <li><a href="work.html" data-page="work.html">Work</a></li>
-      <li><a href="contact.html" data-page="contact.html" class="nav-cta">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="hero-grid"></div>
-  <div class="container hero-inner">
-    <div class="hero-text">
-      <div class="kicker">Aerospace Engineering Student · Santa Barbara City College</div>
-      <h1>Cheyenne Taherkhan</h1>
-      <p class="lede">I'm an aerospace engineering student who likes turning ideas into things you can actually touch — from tiny‑home builds to rocket propulsion housings. Hands-on in CAD, structural analysis, and fabrication.</p>
-      <div class="hero-actions">
-        <a href="work.html" class="btn btn-primary">View My Work</a>
-        <a href="contact.html" class="btn btn-ghost">Get In Touch</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>2027</strong><span>Expected A.S. Aerospace Eng.</span></div>
-        <div><strong>7</strong><span>Hands-on projects</span></div>
-        <div><strong>AutoCAD</strong><span>+ MATLAB, Desmos/Maple</span></div>
-      </div>
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Aerospace Engineering · Santa Barbara City College</div>
+    <h1>I design it in CAD, then I go build it.</h1>
+    <p class="lead">I'm Cheyenne, an aerospace engineering student transferring to a four-year program in Fall 2027. I've drawn and built tiny homes, load-tested a truss I solved by hand, and picked materials for my club's first rocket.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn ghost" href="Cheyenne_Taherkhan_Resume.pdf" target="_blank">Resume (PDF)</a>
     </div>
-    <div class="hero-portrait-wrap">
-      <div class="hero-portrait-ring"></div>
-      <div class="hero-portrait">
-        <img src="hero-portrait.jpg" alt="Cheyenne Taherkhan">
-      </div>
+    <div class="facts">
+      <div><b>3.53</b><span>GPA · Honors Program</span></div>
+      <div><b>A+</b><span>Statics · Circuits · Circuits Lab</span></div>
+      <div><b>Summer 2027</b><span>Open to internships, anywhere</span></div>
     </div>
   </div>
-  <div class="scroll-cue"><span class="bar"></span>Scroll</div>
-</header>
+  <div class="photo"><img src="img/hero.jpg" alt="Cheyenne cutting lumber on a miter saw at Spindrift Tiny Homes"></div>
+</div></header>
 
-<section class="about" id="work-preview">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Selected Work</span>
-      <h2>A few things I've built</h2>
-    </div>
-    <div class="project-grid reveal-stagger">
-      <a class="project-card" href="bamboo-bridge.html">
-        <div class="img-wrap"><img src="bamboo-bridge-1.jpg" alt="Bamboo Bridge Design"></div>
-        <div class="overlay"></div>
-        <div class="arrow">→</div>
-        <div class="info">
-          <span class="tag">ENGR 115 Statics</span>
-          <h3>Bamboo Bridge Design</h3>
-          <p>Pratt truss designed by hand statics, built, and load-tested to a predicted failure.</p>
-        </div>
-      </a>
-      <a class="project-card" href="spindrift.html">
-        <div class="img-wrap"><img src="spindrift-1.jpg" alt="Spindrift Tiny Homes"></div>
-        <div class="overlay"></div>
-        <div class="arrow">→</div>
-        <div class="info">
-          <span class="tag">Internship · 2025</span>
-          <h3>Spindrift Tiny Homes</h3>
-          <p>AutoCAD design and hands-on construction of sustainable tiny homes.</p>
-        </div>
-      </a>
-      <a class="project-card" href="architecture.html">
-        <div class="img-wrap"><img src="architecture-1.jpg" alt="Architecture and design"></div>
-        <div class="overlay"></div>
-        <div class="arrow">→</div>
-        <div class="info">
-          <span class="tag">2022 – 2024</span>
-          <h3>Architecture &amp; Design</h3>
-          <p>Floor plans, structural models, and site development studies.</p>
-        </div>
-      </a>
-      <a class="project-card" href="rocketry.html">
-        <div class="img-wrap"><img src="rocketry-1.jpg" alt="Rocketry Club"></div>
-        <div class="overlay"></div>
-        <div class="arrow">→</div>
-        <div class="info">
-          <span class="tag">SBCC Rocketry Club</span>
-          <h3>Propulsion &amp; Structures</h3>
-          <p>Preliminary propulsion housing design, structural analysis, and safety review.</p>
-        </div>
-      </a>
-    </div>
+<section id="work"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow dark">Selected work</div><h2>Projects I designed, analyzed and built</h2>
+  <p>Each one has the problem, what I did, and how it turned out.</p></div>
+  <div class="grid"><a class="card" href="spindrift.html"><div class="thumb"><img src="img/spin-home.jpg" alt="Spindrift Tiny Homes" loading="lazy"></div><div class="body"><div class="tag">Internship · 2025</div><h3>Spindrift Tiny Homes</h3><p>Drew three custom tiny homes in AutoCAD, built two on site, and ran a wall racking test that changed what the crew built with.</p><div class="chips"><span class="chip">AutoCAD</span><span class="chip">Load testing</span><span class="chip">Framing</span><span class="chip">Client work</span></div></div></a><a class="card" href="bamboo-bridge.html"><div class="thumb"><img src="img/bridge-1.jpg" alt="Bamboo Truss Bridge" loading="lazy"></div><div class="body"><div class="tag">ENGR 115 Statics</div><h3>Bamboo Truss Bridge</h3><p>A Pratt truss solved by hand with the method of joints. We picked the member that would fail first, and in the load test it did.</p><div class="chips"><span class="chip">Statics</span><span class="chip">Method of joints</span><span class="chip">Testing</span><span class="chip">Team of 4</span></div></div></a><a class="card" href="rocketry.html"><div class="thumb"><img src="img/rkt-nosecone.jpg" alt="Rocket Propulsion Subteam" loading="lazy"></div><div class="body"><div class="tag">SBCC Aerospace & Rocket Club</div><h3>Rocket Propulsion Subteam</h3><p>Material selection for the body tube, nose cone and parachute ejection on the club's first rocket, launched in the Mojave Desert in Feb 2026.</p><div class="chips"><span class="chip">Materials</span><span class="chip">Thermal limits</span><span class="chip">Launch ops</span></div></div></a><a class="card" href="circuits.html"><div class="thumb"><img src="img/circ-matlab.jpg" alt="Circuit Analysis & Lab" loading="lazy"></div><div class="body"><div class="tag">ENGR 117 / 117L · Fall 2026</div><h3>Circuit Analysis & Lab</h3><p>Solved DC and RC circuits by hand, then checked every answer in Falstad, LTspice and MATLAB. Finished both classes with an A+.</p><div class="chips"><span class="chip">MATLAB</span><span class="chip">LTspice</span><span class="chip">Oscilloscope</span><span class="chip">Hand analysis</span></div></div></a></div>
+  <div class="small-grid"><a class="card" href="drafting.html"><div class="thumb"><img src="img/draft-5.jpg" alt="Technical Drafting" loading="lazy"></div><div class="body"><div class="tag">Coursework · 2024</div><h3>Technical Drafting</h3><p>Section, auxiliary and multiview drawings to drafting standards.</p></div></a><a class="card" href="architecture.html"><div class="thumb"><img src="img/arch-model.jpg" alt="Architecture & Design" loading="lazy"></div><div class="body"><div class="tag">2022 to 2024</div><h3>Architecture & Design</h3><p>Floor plans, scale models and site studies from before engineering.</p></div></a></div>
+</div></section>
+
+<section class="soft" id="about"><div class="wrap about">
+  <div>
+    <div class="eyebrow dark">About</div>
+    <h2 style="font-size:2rem;letter-spacing:-.02em;margin:8px 0 18px">Hands-on first, then the math to back it up</h2>
+    <p>I like problems I can put my hands on. At Spindrift Tiny Homes I drew homes in AutoCAD in the morning and cut the lumber for them in the afternoon, and when I wasn't sure a wall would hold up on an off-road trailer, I built a test to find out.</p>
+    <p>At Santa Barbara City College I'm finishing my lower-division engineering classes in the Honors Program, and I'm on the propulsion subteam of the Aerospace &amp; Rocket Club. I'm transferring in Fall 2027 to study aerospace engineering, with a focus on structures and propulsion.</p>
+    <p>Outside of class I co-founded the SBCC Slacklining Club, which runs weekly sessions for about 45 people.</p>
   </div>
-</section>
-
-<section id="about">
-  <div class="container">
-    <div class="about-bio reveal" style="max-width:70ch;">
-      <span class="eyebrow">About</span>
-      <h2>Hi, I'm Cheyenne.</h2>
-      <p>I'm a college student at Santa Barbara City College, pursuing my dream of becoming an aerospace engineer.</p>
-      <p>I'm passionate about STEM, especially aerospace and technology. I enjoy learning about engineering, math, and microchips while building strong organizational and leadership skills.</p>
-      <p>Outside of academics, I love planning, problem-solving, and helping others. Thanks for visiting my portfolio and joining me on my journey!</p>
-    </div>
+  <div class="skills">
+    <div class="skill"><h4>CAD &amp; design</h4><div class="chips"><span class="chip">AutoCAD (strongest)</span><span class="chip">Technical drafting</span><span class="chip">Multiview &amp; section views</span></div></div>
+    <div class="skill"><h4>Analysis &amp; code</h4><div class="chips"><span class="chip">MATLAB</span><span class="chip">LTspice</span><span class="chip">C++</span><span class="chip">Statics &amp; truss analysis</span><span class="chip">Spreadsheets</span></div></div>
+    <div class="skill"><h4>Lab &amp; shop</h4><div class="chips"><span class="chip">Oscilloscope</span><span class="chip">Multimeter</span><span class="chip">Breadboarding</span><span class="chip">Vernier sensors</span><span class="chip">3D printing (FDM)</span><span class="chip">Power tools</span><span class="chip">Woodworking</span></div></div>
+    <div class="skill"><h4>Certifications &amp; languages</h4><div class="chips"><span class="chip">MATLAB Onramp (MathWorks)</span><span class="chip">English &amp; Persian (native)</span><span class="chip">U.S. Citizen</span></div></div>
   </div>
-</section>
+</div></section>
 
-<section class="about" id="skills">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Skills &amp; Expertise</span>
-      <h2>What I work with</h2>
-    </div>
-    <div class="skills-grid reveal-stagger">
-      <div class="skill-card">
-        <h4>Engineering Software</h4>
-        <p>Experienced with AutoCAD for design and technical drafting.</p>
-        <div class="skill-tags"><span>AutoCAD</span><span>MATLAB</span><span>Desmos / Maple</span></div>
-      </div>
-      <div class="skill-card">
-        <h4>Programming</h4>
-        <p>Beginner level in Python and C++ through coursework in computer science.</p>
-        <div class="skill-tags"><span>Python</span><span>C++</span></div>
-      </div>
-      <div class="skill-card">
-        <h4>Hands-On Engineering</h4>
-        <p>Worked with a team of engineers on practical projects, including fixing, tweaking, and improving automobiles — gaining valuable experience in teamwork and problem-solving.</p>
-      </div>
-    </div>
+<section id="experience"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow dark">Experience</div><h2>Where I've worked and led</h2></div>
+  <div class="tl">
+    <div class="item"><div class="when">Mar 2025 to Aug 2025 · Bend, OR</div><h4>AutoCAD Designer &amp; Builder Intern, Spindrift Tiny Homes</h4><p>Drew 3 custom homes from client requirements, built 2 on site with the crew, ran a wall racking test, and kept a weight budget under the trailer rating.</p></div>
+    <div class="item"><div class="when">Aug 2024 to present</div><h4>Propulsion Subteam, SBCC Aerospace &amp; Rocket Club</h4><p>Material selection for the body tube, nose cone and parachute ejection. Supported the club's first launch in Feb 2026.</p></div>
+    <div class="item"><div class="when">Fall 2025 to present</div><h4>Co-founder, SBCC Slacklining Club</h4><p>Got the club chartered and funded. Runs weekly sessions for about 45 people.</p></div>
+    <div class="item"><div class="when">Sept 2026 to present</div><h4>Sponsorship Chair, Kappa Sigma (UCSB)</h4><p>Local business outreach for sponsorships, plus twice-weekly park cleanups.</p></div>
+    <div class="item"><div class="when">May 2023 to Oct 2023 · Encinitas, CA</div><h4>Lifeguard &amp; Swim Instructor, YMCA</h4><p>Supervised up to 25 swimmers a shift and taught groups of up to 8, including kids with autism and other disabilities.</p></div>
   </div>
-</section>
+</div></section>
 
-<section id="journey">
-  <div class="container">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Where I'm Headed</span>
-      <h2>Achievements, Strengths &amp; Goals</h2>
-    </div>
-    <div class="triad reveal-stagger">
-      <div class="triad-card">
-        <div class="img-wrap"><img src="achievements.jpg" alt="Achievements"></div>
-        <div class="triad-card-body">
-          <h3>Achievements</h3>
-          <ul>
-            <li>Pursuing Aerospace Engineering</li>
-            <li>Hands-On Engineering Experience</li>
-            <li>Exposure to Advanced Topics</li>
-            <li>Programming and Software Skills</li>
-            <li>Strong Organizational Skills</li>
-            <li>Academic and Analytical Growth</li>
-          </ul>
-        </div>
-      </div>
-      <div class="triad-card">
-        <div class="img-wrap"><img src="strengths.jpg" alt="Strengths"></div>
-        <div class="triad-card-body">
-          <h3>Strengths</h3>
-          <ul>
-            <li>Dedication to aerospace engineering</li>
-            <li>Hands-on experience with engineering projects</li>
-            <li>Knowledge of AutoCAD</li>
-            <li>Strong organizational skills</li>
-            <li>Analytical thinking</li>
-            <li>Resilience in overcoming obstacles</li>
-          </ul>
-        </div>
-      </div>
-      <div class="triad-card">
-        <div class="img-wrap"><img src="goals.jpg" alt="Goals"></div>
-        <div class="triad-card-body">
-          <h3>Goals</h3>
-          <ul>
-            <li>Become an aerospace engineer</li>
-            <li>Work for a leading aerospace company</li>
-            <li>Develop expertise in microchip technology and aerospace systems</li>
-            <li>Build strong leadership skills for future roles</li>
-            <li>Strengthen technical skills in programming and engineering software</li>
-            <li>Inspire others in STEM through personal achievements</li>
-          </ul>
-        </div>
-      </div>
-    </div>
+<section class="contact"><div class="wrap">
+  <h2>Looking for a Summer 2027 internship</h2>
+  <p>I'm free from late May through August 2027 and can work anywhere in the U.S. or abroad. Structures, propulsion, test and manufacturing roles are what I'm after.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:taherkhancheyenne@gmail.com">Email me</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326" target="_blank">LinkedIn</a>
+    <a class="btn ghost" href="Cheyenne_Taherkhan_Resume.pdf" target="_blank">Resume</a>
   </div>
-</section>
+</div></section>
 
-<section id="experience">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Experience</span>
-      <h2>Where I've worked</h2>
-    </div>
-    <div class="exp-grid reveal-stagger">
-      <div class="exp-card">
-        <div class="exp-card-head">
-          <h4>Spindrift Tiny Homes</h4>
-          <span class="exp-dates">Mar – Aug 2025</span>
-        </div>
-        <div class="exp-org">AutoCAD Designer &amp; Builder Intern · Oregon</div>
-        <ul>
-          <li>Produced mechanical &amp; structural drawings in AutoCAD, focused on load distribution and manufacturability</li>
-          <li>Worked directly with builders to test designs under real-world conditions, improving material efficiency by ~10%</li>
-        </ul>
-      </div>
-      <div class="exp-card">
-        <div class="exp-card-head">
-          <h4>YMCA of the USA</h4>
-          <span class="exp-dates">May – Oct 2023</span>
-        </div>
-        <div class="exp-org">Swim Instructor &amp; Lifeguard · Encinitas, CA</div>
-        <ul>
-          <li>Planned and taught swim lessons, developing clear communication and instructional skills</li>
-          <li>Supervised swimming areas and enforced pool safety rules as a certified lifeguard</li>
-        </ul>
-        <span class="role-tag">Swim Instructor</span><span class="role-tag">Lifeguard</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="cta-section">
-  <div class="container">
-    <div class="cta-band reveal">
-      <h2>Let's build something.</h2>
-      <p>I'm looking for engineering internships in design, propulsion, structures, or precision manufacturing.</p>
-      <a href="contact.html" class="btn btn-primary">Get In Touch</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="container footer-inner">
-    <span class="brand"><span class="dot"></span>Cheyenne Taherkhan</span>
-    <ul class="footer-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="work.html">Work</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326/" target="_blank" rel="noopener">LinkedIn</a></li>
-    </ul>
-    <span class="footer-note">© <span data-year></span> Cheyenne Taherkhan</span>
-  </div>
-</footer>
-
-<script src="main.js"></script>
+<footer><div class="wrap">Cheyenne Taherkhan · Aerospace Engineering · Santa Barbara City College · <a href="https://www.linkedin.com/in/cheyenne-taherkhan-9a55a3326" target="_blank">LinkedIn</a></div></footer>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('figure img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
